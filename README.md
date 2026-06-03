@@ -2,6 +2,8 @@
 
 AWS CDK project that creates the AWS IAM role required for Grafana Cloud to read CloudWatch metrics without sharing AWS access keys.
 
+An AWS CDK alternative to the Terraform snippet for creating the Grafana Cloud CloudWatch integration IAM role.
+
 ## What It Creates
 
 - An IAM role trusted by the Grafana Cloud AWS account `008923505280`
